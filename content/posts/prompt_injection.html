@@ -13,8 +13,8 @@ date: 2026-09-24
 
       <div class="short-answer">
         <p>
-          <strong>Short answer:</strong> not much against the newest models, at least with today's attacks.
-          Elsewhere, it's still a real threat.
+          <strong>Short answer:</strong> yes, but it's shrinking fast. Each new generation of models is much harder
+          to fool, yet none is immune, and many models are still easy targets.
         </p>
         <ul>
           <li>Even with 15 tries, attackers beat Opus 5.5 about 1 time in 100. The best from other labs: about 1 in 11 to 1 in 18. Many others: 1 in 4 or worse.
@@ -951,12 +951,20 @@ date: 2026-09-24
         <h2 id="conclusion-is-indirect-prompt-injection-still-a-threat"><a class="heading-link" href="#conclusion-is-indirect-prompt-injection-still-a-threat">Conclusion: is indirect prompt injection still a threat?</a></h2>
 
         <p>
-          <strong>Not much against the newest models, at least with today's attacks.</strong> That could change if
-          someone finds a new kind of attack. It's still a real threat with many other labs' models
-          (<a href="https://deploymentsafety.openai.com/gpt-6-astra#prompt-injection">six were fooled 24–60% of the time</a>),
-          when a request <a href="#go-to-model">falls back to a weaker model</a>, and when the agent can reach
-          <a href="#real-attackers">keys and passwords</a>.
+          <strong>Yes, but it's shrinking fast.</strong>
+          <a href="#newer-models-are-much-harder-to-fool">Newer models are much harder to fool</a>. With 15 tries,
+          attackers now beat Opus 5.5 about
+          <a href="https://www.anthropic.com/claude-opus-5-5-system-card#page=85&amp;zoom=100,0,513">1 time in 100</a>.
         </p>
+
+        <p>It's still a threat when:</p>
+        <ul>
+          <li>the model comes from a lab with weaker defences
+            (<a href="https://deploymentsafety.openai.com/gpt-6-astra#prompt-injection">six were fooled 24–60% of the time</a>)</li>
+          <li>a request <a href="#go-to-model">falls back to a weaker model</a></li>
+          <li>the agent can reach <a href="#real-attackers">keys and passwords</a></li>
+          <li>someone finds a new kind of attack</li>
+        </ul>
 
         <p>
           Simple attacks mostly fail now. In Anthropic's words,
