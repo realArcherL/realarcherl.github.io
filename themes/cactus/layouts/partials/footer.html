@@ -1,6 +1,7 @@
 <footer id="footer">
   <div class="footer-left">
     Copyright  &copy; {{ now.Format "2006" }} {{ if .Site.Copyright }} {{ print .Site.Copyright | markdownify }} {{ else }} {{ print .Site.Title }} {{ end }}
+    · <a href="{{ "privacy/" | relURL }}">Privacy</a>
   </div>
   <div class="footer-right">
     <nav>
