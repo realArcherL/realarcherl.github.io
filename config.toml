@@ -90,7 +90,7 @@ weight = 4
     link = "https://github.com/realarcherl"
   [[params.social]]
     name = "linkedin"
-    link = "https://www.linkedin.com/in/nkjj/"
+    link = "https://www.linkedin.com/in/nshant/"
   #[[params.social]]
     # name = "email"
     # link = "realarcherl@wearehackerone.com"  # no need for "mailto:" in the head
